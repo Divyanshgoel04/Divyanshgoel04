@@ -203,7 +203,7 @@ Worked on an AI-powered customer support automation system, from data preparatio
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/Gmail-4F46E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:goeldivyansh51@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)]([https://www.linkedin.com/in/divyanshgoel](https://www.linkedin.com/in/divyansh-goel-81632329a/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/divyansh-goel-81632329a/)
 [![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Divyanshgoel04)
 
 </div>
