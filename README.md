@@ -217,3 +217,24 @@ Worked on an AI-powered customer support automation system, from data preparatio
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:5B21B6,100:312E81&height=140&section=footer" width="100%" alt="footer" />
 
 </div>
+
+
+<p align="center">
+
+  <picture>
+
+    <source media="(prefers-color-scheme: dark)"
+
+      srcset="https://raw.githubusercontent.com/Divyanshgoel04/Divyanshgoel04/output/github-contribution-grid-snake-dark.svg">
+
+    <source media="(prefers-color-scheme: light)"
+
+      srcset="https://raw.githubusercontent.com/Divyanshgoel04/Divyanshgoel04/output/github-contribution-grid-snake.svg">
+
+    <img alt="GitHub Contribution Snake"
+
+      src="https://raw.githubusercontent.com/Divyanshgoel04/Divyanshgoel04/output/github-contribution-grid-snake.svg">
+
+  </picture>
+
+</p>
