@@ -219,9 +219,9 @@ Worked on an AI-powered customer support automation system, from data preparatio
 </div>
 
 
-<p align="center">
+<div align="center">
 
-  <picture>
+  <div>
 
     <source media="(prefers-color-scheme: dark)"
 
@@ -235,6 +235,6 @@ Worked on an AI-powered customer support automation system, from data preparatio
 
       src="https://raw.githubusercontent.com/Divyanshgoel04/Divyanshgoel04/output/github-contribution-grid-snake.svg">
 
-  </picture>
+  </div>
 
-</p>
+</div>
